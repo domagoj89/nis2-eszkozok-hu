@@ -72,7 +72,7 @@
       "name": "Milyen méretű fintech vállalatnak kell betartania az NIS2 2024. évi LXIX. törvényét?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Magyarországon az SZTFH által 'fontos entitásnak' minősített összes fintech vállalat, fizetési feldolgozó, neobank és digitális kölcsönzési platform kötelezően betartja az NIS2-szabályokat. Ez általában az 50+ alkalmazottal rendelkező cégeket és az évi 10+ millió euro fizetési forgalmat feldolgozókat jelenti, de az SZTFH érték- vagy rendszerkritikalitás alapján kisebb vállalatokat is felsorolhat."
+        "text": "Ez általában az 50+ alkalmazottal rendelkező cégeket vagy az évi 10+ millió eurót meghaladó árbevétellel és mérlegfőösszeggel rendelkező cégeket jelenti, és a kapcsolt vállalkozások adatai önmagában már nem sorolhatnak be kisebb vállalatokat fontos entitásnak."
       }
     },
     {
@@ -80,7 +80,7 @@
       "name": "Mennyi idő van az API biztonsági tesztelés dokumentálásának és az azonosított sebezhetőségek javításának?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Az API biztonsági tesztelést (penetration testing) szemiannuálisan, illetve minden nagyobb alkalmazáskiadás után el kell végezni. Az azonosított kritikus sebezhetőségeket 30 napon belül szükséges orvosolni. A tesztelési eredményeket dokumentálni és az SZTFH auditorainak bemutatni kell az éves megfelelőségellenőrzés során."
+        "text": "Az API biztonsági tesztelést (penetration testing) szemiannuálisan, illetve minden nagyobb alkalmazáskiadás után el kell végezni. Az azonosított kritikus sebezhetőségeket 30 napon belül szükséges orvosolni. A tesztelési eredményeket dokumentálni kell."
       }
     },
     {
@@ -136,7 +136,7 @@
 <!-- WHO QUALIFIES -->
 <div class="container--narrow" style="padding:2.5rem 1.25rem 0;">
   <div style="background:var(--gray-50);border-left:4px solid var(--navy);border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;">
-    <p style="font-size:.95rem;color:var(--navy-dark);line-height:1.65;margin:0;">Magyarországon a NIS2 2024. évi LXIX. törvénye alapján fontos entitásnak minősülnek azok a fintech vállalatok, fizetési feldolgozók, neobankok és digitális kölcsönzési platformok, amelyek fizetési feldolgozási szolgáltatásokat nyújtanak és az átlagos napi feldolgozási érték vagy az aktív felhasználók száma meghaladja az adott küszöbértékeket. A méretétől függetlenül, ha a vállalat kritikus fizetési infrastruktúra része vagy nagy ügyfélbázist kezel, az SZTFH fontos entitásnak sorolhatja be.</p>
+    <p style="font-size:.95rem;color:var(--navy-dark);line-height:1.65;margin:0;">A vállalat akkor sorolható fontos entitásnak, ha önállóan megfelel a törvényi küszöbértékeknek (legalább 50 alkalmazott, vagy az éves nettó árbevétel és mérlegfőösszeg egyaránt meghaladja a 10 millió eurónak megfelelő forintösszeget), vagy közepes vállalkozásnak minősül.</p>
   </div>
 </div>
 
@@ -169,7 +169,7 @@
       </div>
       <div>
         <strong style="color:var(--navy);font-size:.95rem;">Ügyfél-Adatvédelem és NIS2-PSD2-GDPR Összhang</strong>
-        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">A fintech vállalatok biztosítaniuk kell, hogy az ügyfél fizetési és személyes adatainak kezelése összhangban van a 2023. évi XXIII. törvénnyel, a PSD2/PCI DSS szabványokkal és a GDPR-ral egyaránt. Titkosítást kell alkalmazni az adatok tárolása és továbbítása során, valamint korlátozni kell az adatokhoz való hozzáférést csak szükséges személyzetre. A sérüléseknél az SZTFH-nak és az érintetteknek azonnal jelentést kell tenni.</p>
+        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">A fintech vállalatoknak biztosítaniuk kell, hogy az ügyfél fizetési és személyes adatainak kezelése összhangban van a PSD2/PCI DSS szabványokkal és a GDPR-ral. Titkosítást kell alkalmazni az adatok tárolása és továbbítása során, valamint korlátozni kell az adatokhoz való hozzáférést csak szükséges személyzetre. A sérüléseknél az SZTFH-nak és az érintetteknek azonnal jelentést kell tenni.</p>
       </div>
     </div>
     <div class="checklist-item" style="display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--gray-100);">
@@ -214,8 +214,7 @@
     <li style="padding:.5rem 0;color:var(--gray-600);font-size:.93rem;border-bottom:1px solid var(--gray-100);line-height:1.55;">
       <span style="color:#dc2626;margin-right:.5rem;">✗</span>Az incidens-reagálási terv csak GDPR-alapú (72 óra alatt személyek értesítése), de nincs külön NIS2 bejelentési eljárás az SZTFH-nak, ami a kritikus fizetési fennakadások lemaradásához vezet.
     </li>
-    <li style="padding:.5rem 0;color:var(--gray-600);font-size:.93rem;border-bottom:1px solid var(--gray-100);line-height:1.55;">
-      <span style="color:#dc2626;margin-right:.5rem;">✗</span>A szállítói biztonsági felmérések ad-hoc alapon vagy egyáltalán nem végeztetnek el; szokásosan cégek nem követelik meg az ISO 27001 tanúsítványt vagy az SOC 2 auditjelentéseket, annak ellenére, hogy azok az Annex II entitások számára kötelezőek.
+    <li style="padding:.5rem 0;color:var(--gray-600);font-size:.93rem;border-bottom:1px solid var(--gray-100);line-height:1.55;">      <span style="color:#dc2626;margin-right:.5rem;">✗</span>A szállítói biztonsági felmérések ad-hoc alapon vagy egyáltalán nem végeztetnek el; szokásosan cégek nem követelik meg az ISO 27001 tanúsítványt vagy az SOC 2 auditjelentéseket.
     </li>
   </ul>
 </div>
@@ -260,13 +259,13 @@
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
     <h3 style="font-size:.97rem;color:var(--navy);margin:0 0 .5rem;" itemprop="name">Milyen méretű fintech vállalatnak kell betartania az NIS2 2024. évi LXIX. törvényét?</h3>
     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Magyarországon az SZTFH által 'fontos entitásnak' minősített összes fintech vállalat, fizetési feldolgozó, neobank és digitális kölcsönzési platform kötelezően betartja az NIS2-szabályokat. Ez általában az 50+ alkalmazottal rendelkező cégeket és az évi 10+ millió euro fizetési forgalmat feldolgozókat jelenti, de az SZTFH érték- vagy rendszerkritikalitás alapján kisebb vállalatokat is felsorolhat.</p>
+      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Ez általában az 50+ alkalmazottal rendelkező cégeket vagy az évi 10+ millió eurót meghaladó árbevétellel és mérlegfőösszeggel rendelkező cégeket jelenti, és a kapcsolt vállalkozások adatai önmagában már nem sorolhatnak be kisebb vállalatokat fontos entitásnak.</p>
     </div>
   </div>
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
     <h3 style="font-size:.97rem;color:var(--navy);margin:0 0 .5rem;" itemprop="name">Mennyi idő van az API biztonsági tesztelés dokumentálásának és az azonosított sebezhetőségek javításának?</h3>
     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Az API biztonsági tesztelést (penetration testing) szemiannuálisan, illetve minden nagyobb alkalmazáskiadás után el kell végezni. Az azonosított kritikus sebezhetőségeket 30 napon belül szükséges orvosolni. A tesztelési eredményeket dokumentálni és az SZTFH auditorainak bemutatni kell az éves megfelelőségellenőrzés során.</p>
+      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Az API biztonsági tesztelést (penetration testing) szemiannuálisan, illetve minden nagyobb alkalmazáskiadás után el kell végezni. Az azonosított kritikus sebezhetőségeket 30 napon belül szükséges orvosolni. A tesztelési eredményeket dokumentálni kell.</p>
     </div>
   </div>
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
